@@ -82,11 +82,9 @@ Android 13+ 上，不少应用发图或选文件时会直接调起系统自带�
 
 ## 使用方法
 
-1. 去 [Releases](https://github.com/Yilink/Waygate/releases) 下载安装 APK；
-2. 在 LSPosed 中启用 Waygate，作用域 **只勾选「系统框架 (`system`)」**；
-3. **重启手机**；
-4. 打开 Waygate，在「设置」页确认状态为 **运行中**；
-5. 切到「记录」页，触发任意跳转（或点右上角菜单 → **测试跳转**），点记录即可开始配置。
+1. 从 [Releases](https://github.com/Yilink/Waygate/releases) 下载安装 APK，在 LSPosed 中启用并**仅勾选「系统框架 (`system`)」**；
+2. **重启手机**，打开 Waygate 确认状态为 **运行中**；
+3. 切到「记录」页点一下触发的跳转（或右上角 **测试跳转**），直接配置规则即可。
 
 > 说明：Waygate 仅处理跨应用跳转，不干预应用内置 WebView 或同应用内页面跳转；桌面、系统界面、权限弹窗等核心组件默认受保护，不支持拦截。
 
